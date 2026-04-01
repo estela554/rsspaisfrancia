@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Francia</title>
+    <description>Noticias de Francia</description>
+    <link/>
+    <item>
+      <title>Noticia 1</title>
+      <description/>
+      <link/>
+    </item>
+    <item>
+      <title>Noticia 2</title>
+      <description/>
+      <link/>
+    </item>
+    <item>
+      <title>Noticia 3</title>
+      <description/>
+      <link/>
+    </item>
+    <item>
+      <title>Noticia 4</title>
+      <description/>
+      <link/>
+    </item>
+    <item>
+      <title>Noticia 5</title>
+      <description/>
+      <link/>
+    </item>
+  </channel>
+</rss>
